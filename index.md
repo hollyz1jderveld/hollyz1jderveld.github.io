@@ -20,6 +20,8 @@ In the past, I have studied anthropology and ethnography, and conducted research
 
 **five most recent entries:**
 
+2026  ★  Beginning of [Zine Club Rotterdam](http://zine.gromits.space/) with [Sevgi](http://gromits.space/), [Mary](https://mary-davidson.neocities.org/), & [Kendal](https://mycomputer.hotglue.me/)
+
 2026  ✪  [Machine knitting, and knowing each other through (cyber)space, in *Needlebound Vol. 3*](https://www.needlebound.ca/shop/p/the-original-book-ttzy8-7nfah) 
 
 2026  ✪  [Wordsearch for World Telecom Day, in *Orb Speaks Issue 0.5*](https://sincerecorkscrew.neocities.org/orbspeaks0-5) <3
@@ -27,8 +29,6 @@ In the past, I have studied anthropology and ethnography, and conducted research
 2026  ✬  Facilitating [HTML day](https://2026.html.energy/) at the [Internet Archive Europe](https://www.internetarchive.eu/) *(although, entirely organised by [Zinzy](https://www.zinzy.website/) who listed the participants [here](https://www.zinzy.website/2026/08/08/that-was-html-day-2026-amsterdam-edition/)!!)* 
 
 2026  ★  [Cyberia Radio](https://cyberiaradio.neocities.org), as part of [*Fanon Radio*](https://fanon.radio/)'s 12 hour opening marathon
-
-2026  ✪  [A Eulogy for Mii](https://tommi.space/mii-eulogy/), written with [Tommi](https://tommi.space) for [Sevgi's](http://sevgi.gromits.space/) Resurrecting Networks workshop at the [Internet Archive Europe](https://internetarchive.eu)
 
 [more](https://holly.garden/log)
 
