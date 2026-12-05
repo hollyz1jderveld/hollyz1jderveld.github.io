@@ -7,7 +7,7 @@ Welcome to this (spider-)web garden. Although on second thought it *is* very sma
 
 **Holly Zijderveld** is living-and-working-together in the place typically referred to as 'The Netherlands', as well as on this folded up reality that we call 'the internet', which is living in an incredible but definite number of places. She/they are in fact, me, hey˗ˏˋ ˎˊ˗! 
 
-I am usually working on themes such as connection, synthesis, and computing. I am writing poems, publishing, editing, ink stamping, and sometimes working with textile. I am currently writing poems about our relationships with computers and each other, creating Issue 0 of [Edges](https://edgesmag.net), and making other zines and publications. 
+I am usually working on themes such as connection, synthesis, computing, craft, and sincerity. I am writing poems, publishing/making zines, editing, ink stamping, and sometimes working with textile. I am currently writing poems about our relationships with computers and each other, creating Issue 0 of [Edges](https://edgesmag.net), making (libraries of) zines as part of [Zine Club Rotterdam](http://zine.gromits.space), and being extra theory. 
 
 These themes also play into my work in digital humanities support, where I manage two community archives ([Culture Capsule](https://culturecapsule.nl) and an archive for sports in Curaçao, coming soon) and produce podcasts for the [Re/Presenting Europe project](https://re-presentingeurope.nl/). 
 
@@ -45,4 +45,4 @@ Everything on this page is licensed under a [CC BY-SA 4.0 license](https://creat
 
 *the ballet dancer is back outside of the music box again. when she breathes in, it's like she can feel every cell of her lungs in the november air. she never wants to go back*
 
-*as of 3 November, 2026, (the last time this website was updated) this website is two years, ten months, and twenty-nine days old.*
+*as of 5 December, 2026, (the last time this website was updated) this website is three years old.*
